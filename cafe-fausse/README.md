@@ -113,6 +113,16 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
+## Demo Tips
+
+To show the full booking flow in a recorded demo:
+
+1. Run `python seed.py` so tables 1–29 are taken for `2026-08-01 19:00`.
+2. On the Reservations page, book that same date/time — you should get table 30.
+3. Submit one more reservation for the same slot — the API returns 409
+   (“This time slot is fully booked…”) and the form shows that message inline.
+4. Optionally call `GET http://localhost:5000/api/reservations` to inspect DB state.
+
 ## API Endpoints
 
 | Method | Path                 | Purpose                                      |
