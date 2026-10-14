@@ -2,7 +2,7 @@
 Seed script for Café Fausse demo reservations.
 
 Creates one demo customer and 29 reservations for time slot
-2026-08-01 19:00 using tables 1–29. That leaves only table 30 free so a
+2026-10-20 19:00 using tables 1–29. That leaves only table 30 free so a
 demo can show the 30th booking succeeding and the 31st being rejected (409).
 
 Idempotent: clears reservations for that slot first, then re-inserts.
@@ -17,7 +17,7 @@ from app import create_app
 from models import Customer, Reservation, db
 
 # Demo slot used in recorded demos — keep this in sync with your talk track
-DEMO_SLOT = datetime(2026, 8, 1, 19, 0, 0)
+DEMO_SLOT = datetime(2026, 10, 20, 19, 0, 0)
 DEMO_EMAIL = "demo@cafefausse.example"
 
 
