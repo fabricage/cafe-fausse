@@ -1,20 +1,22 @@
 import { useState } from "react";
 
 /**
- * Gallery page — responsive CSS Grid of placeholder images.
+ * Gallery page — responsive CSS Grid of images from public/gallery/.
  * Lightbox: click an image to open a larger overlay; click the overlay to close.
  * React state only — no third-party lightbox libraries.
+ *
+ * Files live in frontend/public/gallery/ and are served from /gallery/...
  */
 
 const IMAGES = [
-  { src: "https://placehold.co/600x400?text=Dish+1", alt: "Signature starter plating" },
-  { src: "https://placehold.co/600x400?text=Dish+2", alt: "Main course presentation" },
-  { src: "https://placehold.co/600x400?text=Dining+Room", alt: "Candlelit dining room" },
-  { src: "https://placehold.co/600x400?text=Dessert", alt: "Seasonal dessert" },
-  { src: "https://placehold.co/600x400?text=Wine+Cellar", alt: "Wine cellar detail" },
-  { src: "https://placehold.co/600x400?text=Chef+Table", alt: "Chef’s table setting" },
-  { src: "https://placehold.co/600x400?text=Amuse", alt: "Amuse-bouche" },
-  { src: "https://placehold.co/600x400?text=Patio", alt: "Evening patio view" },
+  { src: "/gallery/dish-1.jpg", alt: "Signature starter plating" },
+  { src: "/gallery/dish-2.jpg", alt: "Main course presentation" },
+  { src: "/gallery/dining-room.jpg", alt: "Candlelit dining room" },
+  { src: "/gallery/dessert.jpg", alt: "Seasonal dessert" },
+  { src: "/gallery/wine.jpg", alt: "Wine cellar detail" },
+  { src: "/gallery/chef-table.jpg", alt: "Chef’s table setting" },
+  { src: "/gallery/amuse.jpg", alt: "Amuse-bouche" },
+  { src: "/gallery/patio.jpg", alt: "Evening patio view" },
 ];
 
 function Gallery() {
