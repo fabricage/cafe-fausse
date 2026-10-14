@@ -1,20 +1,27 @@
 import { useState } from "react";
 
 /**
- * Gallery page — responsive CSS Grid of placeholder images.
+ * Gallery page — responsive CSS Grid of local photos.
  * Lightbox: click an image to open a larger overlay; click the overlay to close.
  * React state only — no third-party lightbox libraries.
+ *
+ * Photo files live in frontend/public/gallery/. Vite serves that folder from
+ * the site root, so dish-1.jpg is requested as /gallery/dish-1.jpg. A src
+ * that starts with / does not need https://, which is why the pictures load
+ * on localhost even with no outside image service.
+ *
+ * Photos are from Unsplash (free to use). Alt text describes the picture.
  */
 
 const IMAGES = [
-  { src: "https://placehold.co/600x400?text=Dish+1", alt: "Signature starter plating" },
-  { src: "https://placehold.co/600x400?text=Dish+2", alt: "Main course presentation" },
-  { src: "https://placehold.co/600x400?text=Dining+Room", alt: "Candlelit dining room" },
-  { src: "https://placehold.co/600x400?text=Dessert", alt: "Seasonal dessert" },
-  { src: "https://placehold.co/600x400?text=Wine+Cellar", alt: "Wine cellar detail" },
-  { src: "https://placehold.co/600x400?text=Chef+Table", alt: "Chef’s table setting" },
-  { src: "https://placehold.co/600x400?text=Amuse", alt: "Amuse-bouche" },
-  { src: "https://placehold.co/600x400?text=Patio", alt: "Evening patio view" },
+  { src: "/gallery/dish-1.jpg", alt: "Plated salad starter" },
+  { src: "/gallery/dish-2.jpg", alt: "Salmon main course" },
+  { src: "/gallery/dining-room.jpg", alt: "Dining room with set tables" },
+  { src: "/gallery/dessert.jpg", alt: "Strawberry dessert jars" },
+  { src: "/gallery/wine.jpg", alt: "Guests toasting with red wine" },
+  { src: "/gallery/chef-table.jpg", alt: "A plated course served at the table" },
+  { src: "/gallery/amuse.jpg", alt: "Shared starter plate with bread" },
+  { src: "/gallery/patio.jpg", alt: "Restaurant dining room and open kitchen" },
 ];
 
 function Gallery() {
