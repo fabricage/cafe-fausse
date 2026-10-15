@@ -6,22 +6,21 @@ import { useState } from "react";
  * React state only — no third-party lightbox libraries.
  *
  * Photo files live in frontend/public/gallery/. Vite serves that folder from
- * the site root, so dish-1.jpg is requested as /gallery/dish-1.jpg. A src
- * that starts with / does not need https://, which is why the pictures load
- * on localhost even with no outside image service.
- *
- * Photos are from Unsplash (free to use). Alt text describes the picture.
+ * the site root, so Dish1.jpg is requested as /gallery/Dish1.jpg. A src that
+ * starts with / is a path on this website, which is why the pictures load
+ * on localhost. The filename in src must match the file on disk, including
+ * capital letters.
  */
 
 const IMAGES = [
-  { src: "/gallery/dish-1.jpg", alt: "Plated salad starter" },
-  { src: "/gallery/dish-2.jpg", alt: "Salmon main course" },
-  { src: "/gallery/dining-room.jpg", alt: "Dining room with set tables" },
-  { src: "/gallery/dessert.jpg", alt: "Strawberry dessert jars" },
-  { src: "/gallery/wine.jpg", alt: "Guests toasting with red wine" },
-  { src: "/gallery/chef-table.jpg", alt: "A plated course served at the table" },
-  { src: "/gallery/amuse.jpg", alt: "Shared starter plate with bread" },
-  { src: "/gallery/patio.jpg", alt: "Restaurant dining room and open kitchen" },
+  { src: "/gallery/Dish1.jpg", alt: "Chef pouring sauce over a plated dish" },
+  { src: "/gallery/dish2.jpg", alt: "Main course with herbs and sauce" },
+  { src: "/gallery/dining-room.jpg", alt: "Dining room beside tall windows" },
+  { src: "/gallery/dessert.jpg", alt: "Chocolate dessert in a glass" },
+  { src: "/gallery/wine.jpg", alt: "White wine poured at the table" },
+  { src: "/gallery/chef-table.jpg", alt: "Chefs finishing plates in the kitchen" },
+  { src: "/gallery/amuse-buche.jpg", alt: "Salmon amuse-bouche" },
+  { src: "/gallery/patio-view.jpg", alt: "Long dining table under ring lights" },
 ];
 
 function Gallery() {
