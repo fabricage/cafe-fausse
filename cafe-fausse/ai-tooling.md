@@ -27,10 +27,8 @@ in psql, and testing the endpoints — before letting it continue.
   algorithm explicitly in the prompt.
 
 ## What Didn't Work / Required Manual Fixes
-- I'm much more used to just shipping and going live to render and try to deflect local hosting. I dont have the true formal background like other corporate coders in this program with having proper labeling and such I have been. avibe coder before vibe coder was a thing. I am the entire team so theres no pr, it is straight to production and fix any issues. So trying my best to expand my knowledge can be challenging with being formalized to th eindustry standard and seeing another true way of how to do things. I prefer working in supabase because of the user interface over pgAdmin. My mac mini would run extremely slow at times with pgAdmin so I had to try to fix a few things as i went to impact the speed of the program.
+- I'm much more used to just shipping and going live to render and try to deflect local hosting. I dont have the true formal background like other corporate coders in this program with having proper labeling and such I have been a "vibe coder" before vibe coder was a thing. I am the entire team so theres no pr, it is straight to production and fix any issues. So trying my best to expand my knowledge can be challenging with being formalized to th eindustry standard and seeing another true way of how to do things. I prefer working in supabase because of the user interface over pgAdmin. My mac mini would run extremely slow at times with pgAdmin so I had to try to fix a few things as i went to impact the speed of the program.
 - Learning to test the booking the reservation and resetting was challenging but a good learning experience as well. 
 
 ## Reflection
-AI tooling handled the mechanical code generation, but the schema design
-decisions, verification at each phase, and debugging remained my
-responsibility. It was nice to see it develop stage by stage and see how the AI is fastly growing now and can accomplish compared to months ago. 
+AI tooling handled the mechanical code generation, but the schema design decisions, verification at each phase, and debugging remained my responsibility. It was nice to see it develop stage by stage and see how the AI is fastly growing now and can accomplish compared to months ago. 
