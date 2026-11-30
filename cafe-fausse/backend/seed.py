@@ -17,7 +17,7 @@ from app import create_app
 from models import Customer, Reservation, db
 
 # Demo slot used in recorded demos — keep this in sync with your talk track
-DEMO_SLOT = datetime(2026, 10, 20, 19, 0, 0)
+DEMO_SLOT = datetime(2026, 11, 30, 19, 0, 0)
 DEMO_EMAIL = "demo@cafefausse.example"
 
 
